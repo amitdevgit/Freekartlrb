@@ -1,5 +1,5 @@
 {
-    "name": "freekart/freekart",
+    "name": "freekart/freekartlrb",
     "description": "Freekart Laravel Package",
     "type": "library",
     "autoload": {
