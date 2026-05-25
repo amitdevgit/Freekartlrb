@@ -1,0 +1,22 @@
+{
+    "name": "freekart/freekart",
+    "description": "Freekart Laravel Package",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Freekart\\Freekart\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Freekart\\Freekart\\FreekartServiceProvider"
+            ],
+            "aliases": {
+                "Freekart": "Freekart\\Freekart\\Facades\\FreekartFacade"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
